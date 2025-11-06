@@ -236,7 +236,12 @@ const ScrollSpyNav = () => {
       >
         <div className="nav-content">
           {/* Logo/Brand */}
-          <div className="nav-brand" onClick={() => scrollToSection('home')} data-testid="nav-brand">
+          <button 
+            className="nav-brand" 
+            onClick={() => scrollToSection('home')} 
+            data-testid="nav-brand"
+            aria-label="Go to home section"
+          >
             <svg 
               className="logo-icon" 
               viewBox="0 0 40 40" 
@@ -248,7 +253,7 @@ const ScrollSpyNav = () => {
               <path d="M12 20L18 26L28 14" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
             <span className="brand-text">ScrollSpy</span>
-          </div>
+          </button>
 
           {/* Desktop Navigation Links */}
           <ul className="nav-links" data-testid="nav-links">
