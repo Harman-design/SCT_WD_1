@@ -407,10 +407,11 @@ const ScrollSpyNav = () => {
       </nav>
 
       {/* Page Sections */}
-      <section id="home" className="section section-home" data-testid="section-home">
-        <div className="parallax-bg parallax-layer-1"></div>
-        <div className="parallax-bg parallax-layer-2"></div>
-        <div className="section-content">
+      <main id="main-content">
+        <section id="home" className="section section-home" data-testid="section-home">
+          <div className="parallax-bg parallax-layer-1"></div>
+          <div className="parallax-bg parallax-layer-2"></div>
+          <div className="section-content">
           <h1 className="section-title fade-in">Welcome to ScrollSpy Navigation</h1>
           <p className="section-description fade-in">
             A modern, responsive navigation bar with advanced features including theme switching, dropdown menus, mega menu, and beautiful parallax scroll effects.
