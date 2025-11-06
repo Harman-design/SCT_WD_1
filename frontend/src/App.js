@@ -576,6 +576,7 @@ const ScrollSpyNav = () => {
           </div>
         </div>
       </section>
+      </main>
     </div>
   );
 };
