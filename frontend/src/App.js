@@ -223,6 +223,11 @@ const ScrollSpyNav = () => {
 
   return (
     <div className="scrollspy-container">
+      {/* Skip to content link for accessibility */}
+      <a href="#main-content" className="skip-to-content" data-testid="skip-to-content">
+        Skip to main content
+      </a>
+      
       {/* Fixed Navigation */}
       <nav 
         className={`nav-container nav-style-${navStyle} ${isScrolled ? 'nav-scrolled' : ''}`}
